@@ -1,26 +1,32 @@
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
-import type { ReactNode } from 'react';
+import { Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 
-const inter = Inter({ subsets: ['latin'] });
+const jakarta = Plus_Jakarta_Sans({
+    subsets: ['latin'],
+    weight: ['400', '500', '600', '700', '800'],
+    variable: '--font-sans',
+});
+
+const jetbrains = JetBrains_Mono({
+    subsets: ['latin'],
+    weight: ['400', '500', '600'],
+    variable: '--font-mono',
+});
 
 export const metadata: Metadata = {
-    title: 'AwaazSetu — A Voice Bridge for Healthcare',
-    description: 'Voice-assisted clinic follow-up callback coordinator.',
+    title: 'AwaazSetu • Bilingual Healthcare Voice Platform',
+    description: 'AI-Powered Bilingual Patient Follow-Up & Clinic Coordination Dashboard',
 };
 
 export default function RootLayout({
     children,
 }: {
-    children: ReactNode;
+    children: React.ReactNode;
 }) {
     return (
-        <html lang="en">
-            <body className={`${inter.className} min-h-screen bg-[#FAFBF9] text-slate-900 antialiased`}>
-                <div className="bg-teal-950 text-teal-100 text-xs py-1.5 px-4 text-center font-medium tracking-wide">
-                    Hackathon prototype · Fictional data · Simulated calls · Does not diagnose or prescribe
-                </div>
+        <html lang="en" className={`${jakarta.variable} ${jetbrains.variable}`}>
+            <body className="font-sans antialiased bg-slate-950 text-slate-50 selection:bg-indigo-500 selection:text-white">
                 {children}
             </body>
         </html>
