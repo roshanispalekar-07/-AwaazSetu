@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import {
     PhoneCall,
     Stethoscope,
@@ -41,7 +41,7 @@ export default function HomePage() {
                     <div className="flex items-center gap-3">
                         <div className="hidden sm:flex items-center gap-2 text-xs font-medium bg-white/5 text-cyan-200 px-3.5 py-1.5 rounded-full border border-white/10">
                             <Languages className="w-3.5 h-3.5 text-cyan-400" />
-                            <span>English • ಕನ್ನಡ</span>
+                            <span>English â€¢ à²•à²¨à³à²¨à²¡</span>
                         </div>
                         <Link
                             href="/clinic"
@@ -129,7 +129,7 @@ export default function HomePage() {
                                         <span>Languages</span>
                                     </div>
                                     <div className="text-2xl font-extrabold text-white font-mono">2</div>
-                                    <div className="text-[11px] text-cyan-300/70 mt-0.5">English &amp; ಕನ್ನಡ</div>
+                                    <div className="text-[11px] text-cyan-300/70 mt-0.5">English &amp; à²•à²¨à³à²¨à²¡</div>
                                 </div>
 
                                 <div className="rounded-2xl bg-emerald-500/10 border border-emerald-400/20 p-4">
@@ -149,7 +149,7 @@ export default function HomePage() {
                                         <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
                                         <div>
                                             <p className="text-sm font-semibold text-white">Post-Op Medication Care Plan</p>
-                                            <p className="text-xs text-slate-400">PIN Verified • Delivered in Kannada (kn-IN)</p>
+                                            <p className="text-xs text-slate-400">PIN Verified â€¢ Delivered in Kannada (kn-IN)</p>
                                         </div>
                                     </div>
                                     <span className="font-mono text-[11px] px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
@@ -180,3 +180,4 @@ export default function HomePage() {
                             className="group flex-1 rounded-3xl bg-gradient-to-br from-indigo-600/20 via-violet-600/10 to-slate-900/90 border border-indigo-400/30 hover:border-indigo-400 p-7 transition-all hover:shadow-xl hover:shadow-indigo-500/15 flex flex-col justify-between"
                         >
                             <div>
+
